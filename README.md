@@ -1,8 +1,8 @@
 # XAuth Ecosystem Official Website
 
-[![Deploy Next.js site to Pages](https://github.com/xauth-ecosystem/nextjs-xauth-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/xauth-ecosystem/nextjs-xauth-site/actions/workflows/deploy.yml)
+[![Deploy Next.js site to Pages](https://github.com/newlandpe/nextjs-xauth-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/newlandpe/nextjs-xauth-site/actions/workflows/deploy.yml)
 [![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
-[![Next.js Version](https://img.shields.io/github/package-json/dependency-version/xauth-ecosystem/nextjs-xauth-site/next?filename=package.json&logo=next.js&color=black)](https://nextjs.org/)
+[![Next.js Version](https://img.shields.io/github/package-json/dependency-version/newlandpe/nextjs-xauth-site/next?filename=package.json&logo=next.js&color=black)](https://nextjs.org/)
 
 This repository contains the source code for the official XAuth Ecosystem website. The site serves as a central hub for identity management solutions, providing access to documentation, downloads, and community resources.
 
@@ -30,7 +30,7 @@ Before you begin, ensure you have the following tools installed:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/xauth-ecosystem/nextjs-xauth-site.git
+   git clone https://github.com/newlandpe/nextjs-xauth-site.git
    ```
 2. Install dependencies:
    ```bash
