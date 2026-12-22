@@ -1,5 +1,21 @@
 # XAuth Ecosystem Official Website
 
+> [!IMPORTANT]
+> **Project Archived**
+>
+> This repository is archived and no longer maintained. Maintenance overhead for a standalone Next.js web app proved too heavy relative to its value, so the project is no longer actively supported.
+>
+> **Why this project existed**
+>
+> - It provided a dedicated Next.js 16 / React 19 storefront and Markdown-it documentation viewer for the `XAuth Ecosystem` brand, with deployment workflows for GitHub Pages and Vercel.
+>
+> **Why it is archived**
+>
+> - Keeping a separate frontend stack (Next.js, Tailwind Typography, client-side Markdown rendering, and CI/CD pipelines) updated alongside the core repositories added friction without paying off.
+> - Active repositories and documentation live under [`newlandpe`](https://github.com/newlandpe).
+>
+> The source code remains available for reference. You are welcome to fork this repository under the terms of the license.
+
 [![Deploy Next.js site to Pages](https://github.com/newlandpe/nextjs-xauth-site/actions/workflows/deploy.yml/badge.svg)](https://github.com/newlandpe/nextjs-xauth-site/actions/workflows/deploy.yml)
 [![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
 [![Next.js Version](https://img.shields.io/github/package-json/dependency-version/newlandpe/nextjs-xauth-site/next?filename=package.json&logo=next.js&color=black)](https://nextjs.org/)
