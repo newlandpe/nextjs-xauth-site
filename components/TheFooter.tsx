@@ -20,7 +20,7 @@ export default function TheFooter() {
         <div>
           <h4 className="text-white font-black text-xs uppercase tracking-[0.2em] mb-6 break-words">Connect</h4>
           <ul className="space-y-4 text-xs font-bold uppercase tracking-widest text-slate-500 break-words list-none p-0">
-            <li><a href="https://github.com/xauth-ecosystem" className="hover:text-white transition no-underline">GitHub</a></li>
+            <li><a href="https://github.com/newlandpe" className="hover:text-white transition no-underline">GitHub</a></li>
             <li><a href="https://t.me/xauth_ecosystem" className="hover:text-white transition no-underline">Telegram</a></li>
           </ul>
         </div>

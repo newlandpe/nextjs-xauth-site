@@ -19,7 +19,7 @@ export default function SupportPage() {
               <i className="fa-brands fa-github text-5xl text-white mb-8"></i>
               <h3 className="text-2xl font-black text-white uppercase mb-4">GitHub Issues</h3>
               <p className="text-slate-500 text-sm leading-loose uppercase font-bold tracking-widest mb-10 break-words">Best for bug reports and technical feature requests.</p>
-              <a href="https://github.com/xauth-ecosystem" className="block w-full py-4 border border-slate-700 text-white font-black uppercase tracking-widest text-xs hover:bg-white hover:text-black transition">Open Issue</a>
+              <a href="https://github.com/newlandpe" className="block w-full py-4 border border-slate-700 text-white font-black uppercase tracking-widest text-xs hover:bg-white hover:text-black transition">Open Issue</a>
             </div>
 
             <div className="p-12 bg-blue-600 rounded text-center shadow-2xl shadow-blue-900/20">

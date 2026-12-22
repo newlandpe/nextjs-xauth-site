@@ -28,7 +28,7 @@ export default function TheNavBar() {
           <Link href="/support" className={`no-underline transition ${pathname === '/support' ? 'text-blue-500' : 'text-slate-400 hover:text-white'}`}>
             Support
           </Link>
-          <a href="https://github.com/xauth-ecosystem" className="text-slate-500 hover:text-white transition no-underline">
+          <a href="https://github.com/newlandpe" className="text-slate-500 hover:text-white transition no-underline">
             <i className="fa-brands fa-github text-xl"></i>
           </a>
         </div>
